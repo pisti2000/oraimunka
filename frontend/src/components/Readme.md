@@ -1,6 +1,3 @@
-
-Felhasználókezelő React Komponensek
-
 Komponensek
 
 UserForm
@@ -12,8 +9,5 @@ Ez a komponens egy táblázatot jelenít meg, amely a felhasználók listáját 
 UserActions
 Ez a komponens a UserTable részeként jelenik meg, és két gombot tartalmaz: szerkesztés és törlés. A gombok megjelenését a UserActions.css fájl szabályozza.
 
-Használat
-
 A komponensek importálhatók és használhatók más React komponensekben. A stílusfájlokat a komponensek automatikusan betöltik az importálás során.
 
-A stílusok különválasztása segíti a kód olvashatóságát és újrahasznosíthatóságát.
