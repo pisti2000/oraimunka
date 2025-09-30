@@ -1,23 +1,13 @@
 import React from 'react';
+import './UserActions.css';
 
 const UserActions = ({ userId, onEdit, onDelete }) => {
-    const buttonStyle = {
-        padding: '5px',
-        marginRight: '5px',
-        border: 'none',
-        cursor: 'pointer',
-        color: 'white',
-    };
-
-    const editButtonStyle = { ...buttonStyle, backgroundColor: '#2196F3' }; 
-    const deleteButtonStyle = { ...buttonStyle, backgroundColor: '#F44336' }; 
-
     return (
-        <div>
-            <button onClick={onEdit} style={editButtonStyle}>
+        <div className="user-actions">
+            <button onClick={onEdit} className="edit-button">
                 Szerkesztés
             </button>
-            <button onClick={() => onDelete(userId)} style={deleteButtonStyle}>
+            <button onClick={() => onDelete(userId)} className="delete-button">
                 Törlés
             </button>
         </div>
