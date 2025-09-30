@@ -1,6 +1,7 @@
 import React from 'react';
 import UserActions from './UserActions';
 
+
 const UserTable = ({ users, editingId, editedName, editedEmail, onEditStart, onEditCancel, onEditChange, onSave, onDelete }) => {
     const tableHeaderStyle = { border: '1px solid #ccc', padding: '10px', backgroundColor: '#f0f0f0' };
     const tableCellStyle = { border: '1px solid #ccc', padding: '10px', textAlign: 'left' };
